@@ -1,0 +1,1 @@
+# STT MCP server (Deepgram)

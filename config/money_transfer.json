@@ -1,0 +1,65 @@
+{
+  "name": "Money Transfer flow",
+  "tags": ["sanity", "regression","txn"],
+  "language": "en",
+  "description": "User wants to transfer money immediately without recurring, authenticates and confirms the transfer.",
+  "turns": [
+    {
+      "user_says": "i want to transfer 2$ immediately without recurring from 0001 to checking account with 0020",
+      "trigger_type": "silence",
+      "timeout_seconds": 45,
+      "silence_ms": 3000,
+      "pause_after_bot_seconds": 60
+    },
+    {
+      "user_says": "yes",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "1 6 0 2 3",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "1 0 8 1",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "phone number",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "1",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "1 1 1 1 1 1",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "yes",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "not needed",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "no",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "no",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    }
+  ]
+}

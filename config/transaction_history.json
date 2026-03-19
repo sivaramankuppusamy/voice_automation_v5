@@ -1,0 +1,50 @@
+{
+  "name": "Transaction history flow",
+  "tags": ["sanity", "regression","txn"],
+  "language": "en",
+  "description": "User asks for Transaction history, authenticates and gets the transaction details.",
+  "turns": [
+    {
+      "user_says": "transaction history",
+      "trigger_type": "silence",
+      "timeout_seconds": 45,
+      "silence_ms": 3000,
+      "pause_after_bot_seconds": 60
+    },
+    {
+      "user_says": "1 6 0 2 3",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "1 0 8 1",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "0 0 0 1",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "no",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "no",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "no",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "no",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    }
+  ]
+}

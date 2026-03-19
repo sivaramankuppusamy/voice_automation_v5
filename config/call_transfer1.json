@@ -1,0 +1,16 @@
+{
+  "name": "Call Transfer",
+  "tags": ["sanity", "regression","call-routing"],
+  "expected_transfer_to": "+13163132809",
+  "language": "en",
+  "description": "User asks for Credit card loan department, the system should transfer the call to the credit card loan department.",
+  "turns": [
+    {
+      "user_says": "Credit card loan department",
+      "trigger_type": "silence",
+      "timeout_seconds": 45,
+      "silence_ms": 3000,
+      "hangup_after_playback_seconds": 20
+    }
+  ]
+}

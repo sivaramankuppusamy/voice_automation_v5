@@ -1,0 +1,35 @@
+# Voice Bot QA - dependencies
+# Python 3.10+
+
+# MCP server
+mcp[cli]>=1.0.0
+
+# Twilio
+twilio>=9.0.0
+
+# STT: Deepgram and/or AssemblyAI (set STT_PROVIDER=deepgram or assemblyai in .env)
+deepgram-sdk>=3.0.0
+assemblyai>=0.17.0
+
+# Webhook server for Twilio
+flask>=3.0.0
+
+# Phase 2: WebSocket for Twilio Media Streams (flask-sock works with app.run, no gevent)
+flask-sock>=0.7.0
+
+# Phase 2: TTS (text -> mulaw 8kHz for stream). gtts+pydub need ffmpeg; pyttsx3 is fallback (no ffmpeg).
+gtts>=2.5.0
+pydub>=0.25.1
+pyttsx3>=2.90
+
+# Python 3.13+ has no stdlib audioop; use audioop-lts for mulaw/rms
+audioop-lts>=0.2.0
+
+# Pronunciation/transcript validation (Gemini). Use google-genai (not deprecated google-generativeai).
+google-genai>=1.0.0
+
+# Config
+python-dotenv>=1.0.0
+
+# HTTP for optional Deepgram REST (if not using SDK)
+requests>=2.31.0

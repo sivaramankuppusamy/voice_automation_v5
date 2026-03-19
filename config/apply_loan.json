@@ -1,0 +1,30 @@
+{
+    "name": "Personal loan application flow",
+    "tags": ["sanity", "regression", "info"],
+    "language": "en",
+    "description": "User asks about applying for a personal loan and chooses online application.",
+    "turns": [
+      {
+        "user_says": "i want to apply for personal loan, can you help me?",
+        "trigger_type": "silence",
+        "timeout_seconds": 45,
+        "silence_ms": 3000,
+        "pause_after_bot_seconds": 60
+      },
+      {
+        "user_says": "online application",
+        "trigger_type": "silence",
+        "silence_ms": 4000
+      },
+      {
+        "user_says": "not needed",
+        "trigger_type": "silence",
+        "silence_ms": 4000
+      },
+      {
+        "user_says": "no",
+        "trigger_type": "silence",
+        "silence_ms": 4000
+      }
+    ]
+  }

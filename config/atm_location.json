@@ -1,0 +1,40 @@
+{
+  "name": "ATM Location",
+  "tags": ["sanity", "regression"],
+  "description": "User asks for ATM locations by zipcode, selects SMS to receive details, and confirms phone number.",
+  "language": "en",
+  "turns": [
+    {
+      "user_says": "A T M location",
+      "trigger_type": "silence",
+      "timeout_seconds": 45,
+      "silence_ms": 3000,
+      "pause_after_bot_seconds": 60
+    },
+    {
+      "user_says": "7 6 3 5 4",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "yes",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "send to 6 5 0 2 1 5 8 3 5 4",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "yes",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    },
+    {
+      "user_says": "no",
+      "trigger_type": "silence",
+      "silence_ms": 4000
+    }
+  ]
+}
